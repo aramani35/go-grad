@@ -1,5 +1,7 @@
 package core
 
+import "fmt"
+
 // Generic set for keeping track of children
 type Set[T comparable] map[T]struct{}
 
@@ -51,4 +53,8 @@ func NewValue(data float32, opts ...ValueOpt) *Value {
 	}
 
 	return val
+}
+
+func (v Value) String() string {
+	return fmt.Sprintf("Value(Label: %q, Data: %.5f, Grad: %.5f)", v.Label, v.Data, v.Grad)
 }

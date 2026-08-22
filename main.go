@@ -7,7 +7,11 @@ import (
 )
 
 func main() {
-	a := core.NewValue(0.0)
+	a := core.NewValue(3.0, core.WithLabel("a"))
+	b := core.NewValue(2.0, core.WithLabel("b"))
+	c := a.Add(b, "c")
+	d := c.Mul(a, "d")
 
-	fmt.Println(a)
+	fmt.Println(c)
+	fmt.Println(d)
 }
