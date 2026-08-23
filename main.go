@@ -4,6 +4,7 @@ import (
 	"fmt"
 
 	"github.com/aramani35/go-grad/core"
+	"github.com/aramani35/go-grad/viz"
 )
 
 func main() {
@@ -14,4 +15,6 @@ func main() {
 
 	fmt.Println(c)
 	fmt.Println(d)
+
+	viz.CreateExprGraph(d)
 }
